@@ -8,9 +8,7 @@
 
 </div>
 
-<br />
-
-<img src="assets/readme/section-about.svg" width="100%" alt="Systems, code and reality" />
+### Systems, Code & Reality
 
 Most people look at civil engineering and software as distant worlds; I treat them as **identical optimization problems with different constraints**. I take the rigor of physical stress limits, finite elements, and failure margins, and translate it straight into machine learning architectures, automated reasoning pipelines, and resilient backend services.
 
@@ -20,9 +18,9 @@ Most people look at civil engineering and software as distant worlds; I treat th
 | **Full Stack Architecture** | End-to-end applications where data layers, APIs and client interfaces communicate without breaking under load. |
 | **Engineering Mindset** | Hardcore algorithmic efficiency, systemic fault tolerance and zero patience for fragile design. |
 
-<br />
+<img src="assets/readme/equations.svg" width="100%" alt="Structures: K u = F and the beam equation. Numerical analysis: Newton-Raphson. Learning: gradient descent. Both worlds meet in the physics-informed neural network loss." />
 
-<img src="assets/readme/section-stack.svg" width="100%" alt="Core stack" />
+### Core Stack
 
 <div align="center">
 
@@ -47,15 +45,11 @@ Most people look at civil engineering and software as distant worlds; I treat th
 
 </div>
 
-<br />
+### Commit Activity
 
-<img src="assets/readme/section-activity.svg" width="100%" alt="GitHub activity" />
+<img src="assets/readme/skyline.svg" width="100%" alt="Commit skyline: one building per week of the last year, taller with more commits" />
 
-<div align="center">
-
-<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar with language distribution and activity radar (commits, issues, pull requests, reviews, repositories)" />
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=boanergesdaza&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000F&title_color=FFC832" width="49%" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com/?user=boanergesdaza&theme=tokyonight&hide_border=true&background=00000F&ring=FFC832&currStreakLabel=FFC832" width="49%" alt="GitHub streak" />
-
-</div>
+<p align="center">
+  <img src="assets/readme/languages.svg" width="49%" alt="Languages by share of commits" />
+  <img src="assets/readme/stats.svg" width="49%" alt="Contribution results for the last 52 weeks" />
+</p>
