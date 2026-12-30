@@ -30,6 +30,10 @@ class SummarizeTest(unittest.TestCase):
         s = data.summarize(raw([9] * 7 + [1] * 7 * 52))
         self.assertEqual((len(s["weeks"]), s["weeks"][0], s["weeks"][-1]), (52, 7, 7))
 
+    def test_week_starts_and_total_match_the_drawn_weeks(self):
+        s = data.summarize(raw([9] * 7 + [1] * 7 * 52))
+        self.assertEqual((s["week_starts"][0], len(s["week_starts"]), s["total"]), ("2026-01-11", 52, 364))
+
     def test_streaks(self):
         s = data.summarize(raw([1, 1, 0, 1, 1, 1, 0]))
         self.assertEqual((s["longest_streak"], s["current_streak"]), (3, 3))

@@ -26,11 +26,8 @@ def main(argv: list, root: Path = REPO) -> int:
 
     # Draw everything before writing so a failure leaves the old files alone.
     files = {
-        "assets/readme/hero.svg": render.hero(),
-        "assets/readme/equations.svg": render.equations(),
         "assets/readme/skyline.svg": render.skyline(stats),
-        "assets/readme/languages.svg": render.languages(stats),
-        "assets/readme/stats.svg": render.stats(stats),
+        "assets/readme/results.svg": render.results(stats),
     }
     if fetched:
         files["data/stats.json"] = json.dumps(stats, indent=1)

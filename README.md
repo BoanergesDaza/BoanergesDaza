@@ -1,28 +1,32 @@
-<div align="center">
+# Boanerges Daza Torres
 
-<img src="assets/readme/hero.svg" width="100%" alt="Kevin Daza: Civil Engineer, AI Engineer and Full Stack Developer" />
+**Full Stack Developer building AI · Civil Engineering background**<br>
+I turn physical problems into models and working software.<br>
+From loads and deflections to neural networks, APIs and interfaces.
 
-<p><em>Turning structural discipline into raw compute, intelligent models, and functional systems.</em></p>
+*Turning structural discipline into raw compute, intelligent models, and functional systems.*
 
 <a href="https://www.linkedin.com/in/kbdt/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-</div>
+## What I build
 
-### Systems, Code & Reality
+Civil engineering and software look like distant worlds; I treat them as **identical optimization problems with different constraints**. I take the rigor of stress limits, finite elements and failure margins into machine learning architectures, automated reasoning pipelines and resilient backend services.
 
-Most people look at civil engineering and software as distant worlds; I treat them as **identical optimization problems with different constraints**. I take the rigor of physical stress limits, finite elements, and failure margins, and translate it straight into machine learning architectures, automated reasoning pipelines, and resilient backend services.
+- **AI & Python:** neural systems, custom LLM integrations, predictive inference engines and mathematical modeling designed to execute, not just theorize.
+- **Full stack:** end-to-end applications where data layers, APIs and interfaces communicate without breaking under load.
+- **Engineering mindset:** algorithmic efficiency, systemic fault tolerance and zero patience for fragile design.
 
-| Focus | What I do |
-| :-- | :-- |
-| **Machine Learning & Python** | Neural systems, custom LLM integrations, predictive inference engines and mathematical modeling designed to execute, not just theorize. |
-| **Full Stack Architecture** | End-to-end applications where data layers, APIs and client interfaces communicate without breaking under load. |
-| **Engineering Mindset** | Hardcore algorithmic efficiency, systemic fault tolerance and zero patience for fragile design. |
+## Where structures meet neural networks
 
-<img src="assets/readme/equations.svg" width="100%" alt="Structures: K u = F and the beam equation. Numerical analysis: Newton-Raphson. Learning: gradient descent. Both worlds meet in the physics-informed neural network loss." />
+A network learns how a beam bends using only the governing equation and the supports.
 
-### Core Stack
+<p align="center"><img src="assets/readme/beam.svg" width="640" alt="Propped cantilever under a triangular load: deflection and bending moment from the network match the exact solution" /></p>
 
-<div align="center">
+<p align="center"><img src="assets/readme/network.svg" width="640" alt="Network with one input, ten tanh neurons and one output; link thickness shows the trained weights" /></p>
+
+<p align="center"><img src="assets/readme/training.svg" width="640" alt="Training loss and error against the exact solution over 30,000 iterations; final relative error about 0.006 percent" /></p>
+
+## My toolbox
 
 **AI, Math & Core Logic**
 
@@ -43,13 +47,13 @@ Most people look at civil engineering and software as distant worlds; I treat th
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
 
-</div>
+**Structures & 3D**
 
-### Commit Activity
+<img src="https://img.shields.io/badge/OpenSees-1F4E79?style=flat" alt="OpenSees" />
+<img src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white" alt="Three.js" />
 
-<img src="assets/readme/skyline.svg" width="100%" alt="Commit skyline: one building per week of the last year, taller with more commits" />
+## Built commit by commit
 
-<p align="center">
-  <img src="assets/readme/languages.svg" width="49%" alt="Languages by share of commits" />
-  <img src="assets/readme/stats.svg" width="49%" alt="Contribution results for the last 52 weeks" />
-</p>
+<p align="center"><img src="assets/readme/skyline.svg" width="640" alt="Commit skyline: one building per week, one lit window per contribution" /></p>
+
+<p align="center"><img src="assets/readme/results.svg" width="640" alt="Languages by share of commits and contribution results for the last 52 weeks" /></p>

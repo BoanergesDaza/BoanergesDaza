@@ -36,3 +36,10 @@ ecuaciones y análisis numérico, con los commits como rascacielos.
 - Un script en Python sin dependencias genera los SVG.
 - Se retiran el flujo del gráfico 3D y la carpeta `profile-3d-contrib`.
 - Se reemplazan la portada de cercha y los encabezados actuales de la rama.
+
+## Revisión aprobada con muestra (reemplaza lo anterior donde choque)
+- Fondo gris oscuro tipo GitHub; imágenes de 600 de ancho, pensadas para celular.
+- Orden: nombre y bio en texto, What I build, viga + red + entrenamiento, toolbox, skyline y resultados.
+- PINN real: viga empotrada-apoyada con carga triangular, 10 neuronas, sin datos de la solución.
+- Figuras fijas en `scripts/static_art` (numpy y matplotlib). GitHub Actions solo redibuja skyline y resultados.
+- Cada ventana encendida es una contribución, en posición aleatoria fija por semana.

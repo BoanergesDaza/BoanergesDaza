@@ -71,12 +71,16 @@ def summarize(raw: dict) -> dict:
         languages.append(["Other", rest])
 
     totals = [sum(week) for week in weeks][-52:]
+    totals = [0] * (52 - len(totals)) + totals
+    starts = [week["contributionDays"][0]["date"] for week in calendar["weeks"]][-52:]
+    starts = [""] * (52 - len(starts)) + starts
     return {
-        "total": calendar["totalContributions"],
-        "weeks": [0] * (52 - len(totals)) + totals,
+        "total": sum(totals),
+        "weeks": totals,
+        "week_starts": starts,
         "longest_streak": longest,
         "current_streak": current,
-        "weekly_mean": calendar["totalContributions"] / 52,
+        "weekly_mean": sum(totals) / 52,
         "stars": sum(repo["stargazerCount"] for repo in raw["repositories"]["nodes"]),
         "prs": collection["totalPullRequestContributions"],
         "issues": collection["totalIssueContributions"],
