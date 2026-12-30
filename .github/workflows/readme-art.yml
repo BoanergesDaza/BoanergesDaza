@@ -1,0 +1,32 @@
+name: Draw README night city
+
+on:
+  schedule:
+    - cron: "17 18 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: python3 -m unittest discover -s tests
+      - name: Draw
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/build.py
+      - name: Commit and push
+        # The address is deliberately not linked to an account, so refreshes never count as contributions.
+        run: |
+          git config user.name Boanerges
+          git config user.email readme-refresh@users.invalid
+          git add data assets/readme
+          git diff --cached --quiet || { git commit -m "chore: refresh commit skyline" && git push; }
