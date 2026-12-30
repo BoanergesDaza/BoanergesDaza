@@ -100,8 +100,19 @@ def skyline(s: dict) -> str:
     active = sum(1 for count in s["weeks"] if count)
     wide = min(48.0, 1134 / max(active, 1)) if active == 52 else min(48.0, (1134 - (52 - active) * 12) / max(active, 1))
     narrow = (1134 - active * wide) / max(52 - active, 1)
-    x = 33.0
+    centers, left = [], 33.0
     for count in s["weeks"]:
+        slot = wide if count else narrow
+        centers.append(left + (slot - 4) / 2)
+        left += slot
+    labelled = {}
+    for week in sorted(range(len(s["weeks"])), key=lambda i: (-s["weeks"][i], -i)):
+        if s["weeks"][week]:
+            span = len(str(s["weeks"][week])) * 12
+            if all(abs(centers[week] - centers[other]) >= (span + size) / 2 for other, size in labelled.items()):
+                labelled[week] = span
+    x = 33.0
+    for week, count in enumerate(s["weeks"]):
         slot = wide if count else narrow
         width = round(slot - 4, 1)
         if not count:
@@ -122,7 +133,7 @@ def skyline(s: dict) -> str:
             f'<g class="building" data-commits="{count}">'
             f'<rect x="{x:.1f}" y="{top}" width="{width}" height="{height}" fill="{TOWER}" stroke="{TOWER_EDGE}"/>'
             f'<line x1="{middle:.1f}" y1="{top}" x2="{middle:.1f}" y2="{top - 14}" stroke="{MUTED}"/>'
-            f'{windows}{_text(f"{middle:.1f}", top - 22, count, 20, WARM, anchor="middle")}</g>')
+            f'{windows}{_text(f"{middle:.1f}", top - 22, count, 20, WARM, anchor="middle") if week in labelled else ""}</g>')
         x += slot
     body += [f'<rect x="24" y="{ground}" width="1152" height="3" fill="{TOWER_EDGE}"/>',
              _text(34, 404, "52 weeks ago", 20, MUTED),

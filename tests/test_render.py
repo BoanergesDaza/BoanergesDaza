@@ -55,6 +55,14 @@ class RenderTest(unittest.TestCase):
         self.assertNotIn("ℒ_data", render.equations())
         self.assertIn(">data</tspan>", render.equations())
 
+    def test_count_labels_never_overlap(self):
+        for weeks in ([0] * 7 + [53] * 45, [53] * 52, [80 + i for i in range(52)], [1] * 51 + [500]):
+            labels = [g.find(NS + "text") for g in groups(render.skyline(stats(weeks=weeks)), "building")]
+            spans = sorted((float(t.get("x")), len(t.text) * 11) for t in labels if t is not None)
+            for (x1, w1), (x2, w2) in zip(spans, spans[1:]):
+                self.assertGreaterEqual(x2 - x1, (w1 + w2) / 2)
+            self.assertIn(str(max(weeks)), [t.text for t in labels if t is not None])
+
     def test_no_languages(self):
         self.assertIn("no data yet", render.languages(EMPTY))
 
