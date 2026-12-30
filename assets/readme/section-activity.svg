@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-labelledby="t d">
+<title id="t">GitHub activity</title><desc id="d">Section header: GitHub activity</desc>
+<rect width="1200" height="96" rx="18" fill="#00000F"/>
+<text x="36" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="28" fill="#FFC832">03</text>
+<text x="100" y="63" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#F5F5FA">GitHub activity</text>
+<line x1="820" y1="48" x2="1136" y2="48" stroke="#2A3050" stroke-width="2"/><circle cx="820" cy="48" r="7" fill="#00000F" stroke="#4C9BD6" stroke-width="3"/><circle cx="978" cy="48" r="7" fill="#00000F" stroke="#9AA0B4" stroke-width="3"/><circle cx="1136" cy="48" r="7" fill="#00000F" stroke="#FFC832" stroke-width="3"/>
+</svg>

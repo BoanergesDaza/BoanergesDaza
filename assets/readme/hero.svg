@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Kevin Daza — Civil, AI and Full Stack Engineer</title><desc id="d">A structural truss that turns into a neural network.</desc>
+<rect width="1200" height="360" rx="18" fill="#00000F"/>
+<line x1="700" y1="250" x2="780" y2="250" stroke="#4C9BD6" stroke-width="2"/>
+<line x1="780" y1="250" x2="860" y2="250" stroke="#4C9BD6" stroke-width="2"/>
+<line x1="740" y1="150" x2="820" y2="150" stroke="#4C9BD6" stroke-width="2"/>
+<line x1="700" y1="250" x2="740" y2="150" stroke="#4C9BD6" stroke-width="2"/>
+<line x1="740" y1="150" x2="780" y2="250" stroke="#4C9BD6" stroke-width="2"/>
+<line x1="780" y1="250" x2="820" y2="150" stroke="#4C9BD6" stroke-width="2"/>
+<line x1="820" y1="150" x2="860" y2="250" stroke="#4C9BD6" stroke-width="2"/>
+<line x1="820" y1="150" x2="940" y2="90" stroke="#2A3050" stroke-width="2"/>
+<line x1="820" y1="150" x2="940" y2="180" stroke="#2A3050" stroke-width="2"/>
+<line x1="820" y1="150" x2="940" y2="270" stroke="#2A3050" stroke-width="2"/>
+<line x1="860" y1="250" x2="940" y2="90" stroke="#2A3050" stroke-width="2"/>
+<line x1="860" y1="250" x2="940" y2="180" stroke="#2A3050" stroke-width="2"/>
+<line x1="860" y1="250" x2="940" y2="270" stroke="#2A3050" stroke-width="2"/>
+<line x1="940" y1="90" x2="1040" y2="135" stroke="#2A3050" stroke-width="2"/>
+<line x1="940" y1="90" x2="1040" y2="225" stroke="#2A3050" stroke-width="2"/>
+<line x1="940" y1="180" x2="1040" y2="135" stroke="#2A3050" stroke-width="2"/>
+<line x1="940" y1="180" x2="1040" y2="225" stroke="#2A3050" stroke-width="2"/>
+<line x1="940" y1="270" x2="1040" y2="135" stroke="#2A3050" stroke-width="2"/>
+<line x1="940" y1="270" x2="1040" y2="225" stroke="#2A3050" stroke-width="2"/>
+<line x1="1040" y1="135" x2="1130" y2="180" stroke="#FFC832" stroke-width="2"/>
+<line x1="1040" y1="225" x2="1130" y2="180" stroke="#FFC832" stroke-width="2"/>
+<circle cx="700" cy="250" r="6" fill="#00000F" stroke="#4C9BD6" stroke-width="3"/>
+<circle cx="780" cy="250" r="6" fill="#00000F" stroke="#4C9BD6" stroke-width="3"/>
+<circle cx="860" cy="250" r="6" fill="#00000F" stroke="#4C9BD6" stroke-width="3"/>
+<circle cx="740" cy="150" r="6" fill="#00000F" stroke="#4C9BD6" stroke-width="3"/>
+<circle cx="820" cy="150" r="6" fill="#00000F" stroke="#4C9BD6" stroke-width="3"/>
+<circle cx="940" cy="90" r="6" fill="#00000F" stroke="#9AA0B4" stroke-width="3"/>
+<circle cx="940" cy="180" r="6" fill="#00000F" stroke="#9AA0B4" stroke-width="3"/>
+<circle cx="940" cy="270" r="6" fill="#00000F" stroke="#9AA0B4" stroke-width="3"/>
+<circle cx="1040" cy="135" r="6" fill="#00000F" stroke="#FFC832" stroke-width="3"/>
+<circle cx="1040" cy="225" r="6" fill="#00000F" stroke="#FFC832" stroke-width="3"/>
+<circle cx="1130" cy="180" r="12" fill="#FFC832"/>
+<path d="M700 258 l-14 22 h28 z" fill="none" stroke="#9AA0B4" stroke-width="2"/>
+<path d="M860 258 l-14 22 h28 z" fill="none" stroke="#9AA0B4" stroke-width="2"/>
+<path d="M780 82 V126 M772 114 L780 128 L788 114" fill="none" stroke="#FFC832" stroke-width="3"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#9AA0B4" text-anchor="middle"><text x="780" y="320">structure</text><text x="1040" y="320">model</text></g>
+<text x="64" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="84" font-weight="800" fill="#F5F5FA">Kevin Daza</text>
+<rect x="66" y="178" width="72" height="6" rx="3" fill="#FFC832"/>
+<text x="64" y="232" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" fill="#F5F5FA">Civil · AI · Full Stack Engineer</text>
+<text x="64" y="284" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#9AA0B4">From load paths to data pipelines.</text>
+</svg>
