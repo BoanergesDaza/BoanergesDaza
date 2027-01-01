@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="452" viewBox="0 0 600 452" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img">
-<title>Languages and results: Python 68%, PowerShell 24%, JavaScript 8%, 41 contributions, 2 best streak (days), 0.79 per week, 1 current streak</title>
-<rect x="0.5" y="0.5" width="599.0" height="451.0" fill="#161b22" stroke="#30363d" rx="12"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="368" viewBox="0 0 600 368" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<title>Languages and results: Python 68%, PowerShell 24%, JavaScript 8%, 41 contributions, 2 best streak (days), 0.79 per week</title>
+<rect x="0.5" y="0.5" width="599.0" height="367.0" fill="#161b22" stroke="#30363d" rx="12"/>
 <text x="24" y="40" font-size="26" font-weight="700" text-anchor="start" fill="#e6edf3">Languages</text>
 <text x="576" y="40" font-size="20" font-weight="400" text-anchor="end" fill="#9aa4af">share of commits</text>
 <text x="24" y="82" font-size="22" font-weight="400" text-anchor="start" fill="#e6edf3">Python</text>
@@ -22,6 +22,4 @@
 <text x="300" y="338" font-size="20" font-weight="400" text-anchor="middle" fill="#9aa4af">best streak (days)</text>
 <text x="490" y="304" font-size="38" font-weight="700" text-anchor="middle" fill="#f2b84b">0.79</text>
 <text x="490" y="338" font-size="20" font-weight="400" text-anchor="middle" fill="#9aa4af">per week</text>
-<text x="110" y="388" font-size="38" font-weight="700" text-anchor="middle" fill="#f2b84b">1</text>
-<text x="110" y="422" font-size="20" font-weight="400" text-anchor="middle" fill="#9aa4af">current streak</text>
 </svg>
